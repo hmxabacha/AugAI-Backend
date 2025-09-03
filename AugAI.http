@@ -1,0 +1,6 @@
+@AugAI_HostAddress = http://localhost:5077
+
+GET {{AugAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
